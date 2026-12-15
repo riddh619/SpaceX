@@ -1,0 +1,10 @@
+# Compiled binaries and build artifacts
+*.exe
+*.dll
+*.o
+*.a
+*.obj
+bin/
+obj/
+*.depend
+*.layout
